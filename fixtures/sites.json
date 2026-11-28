@@ -1,0 +1,86 @@
+{
+  "windows": [
+    {
+      "window": "w1",
+      "start": 10,
+      "end": 18,
+      "capacity": 93
+    },
+    {
+      "window": "w2",
+      "start": 24,
+      "end": 34,
+      "capacity": 82
+    },
+    {
+      "window": "w3",
+      "start": 38,
+      "end": 43,
+      "capacity": 60
+    }
+  ],
+  "blocks": [
+    {
+      "name": "caption-leader",
+      "data": "RGVtbyByZWNvcmRpbmcuIE5vIHJlYWwgcGF0aWVudCBkYXRhLgo=",
+      "hash": "2855e40174306825f938632359cfa3343c5bb431f907d78d1fc3f3cbcce177f3",
+      "length": 38
+    },
+    {
+      "name": "caption-extra",
+      "data": "RmljdGlvbmFsIGxhYiB0aHJlZSBkcmFmdCBjYXB0aW9uLgo=",
+      "hash": "1455ae0dc1771e0ef0f129923faae0b83be06bf1b5b836d5fce385918d8034be",
+      "length": 35
+    },
+    {
+      "name": "camera-take-a",
+      "data": "QTogaWxsdXN0cmF0aW9uIGZyYW1lIDM0MC4K",
+      "hash": "d77ed1ded91b88cc13d4c09a9e0360430604ecb27a3c1f5fcf2d29e371b0a493",
+      "length": 27
+    },
+    {
+      "name": "camera-take-b",
+      "data": "QjogaWxsdXN0cmF0aW9uIGZyYW1lIDQxOS4K",
+      "hash": "b9998bf253588b475a1debbc9341560f99b66a630ed70f03c96f553d3ab00891",
+      "length": 27
+    }
+  ],
+  "assets": {
+    "lab-a": {
+      "version": 8,
+      "parts": [
+        "d77ed1ded91b88cc13d4c09a9e0360430604ecb27a3c1f5fcf2d29e371b0a493",
+        "2855e40174306825f938632359cfa3343c5bb431f907d78d1fc3f3cbcce177f3",
+        "1455ae0dc1771e0ef0f129923faae0b83be06bf1b5b836d5fce385918d8034be"
+      ],
+      "grade": "teaching-approved"
+    },
+    "lab-b": {
+      "version": 5,
+      "parts": [
+        "b9998bf253588b475a1debbc9341560f99b66a630ed70f03c96f553d3ab00891",
+        "2855e40174306825f938632359cfa3343c5bb431f907d78d1fc3f3cbcce177f3"
+      ],
+      "grade": "public-demo"
+    }
+  },
+  "readings": {
+    "diode": {
+      "batch": "d-5",
+      "seen_windows": [
+        "w1"
+      ],
+      "receipts_pending": [
+        "d-5"
+      ]
+    },
+    "edit": {
+      "objects": [
+        "lab-a:7"
+      ],
+      "holding": [
+        "2855e40174306825f938632359cfa3343c5bb431f907d78d1fc3f3cbcce177f3"
+      ]
+    }
+  }
+}

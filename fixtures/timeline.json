@@ -1,0 +1,163 @@
+[
+  {
+    "kind": "approval",
+    "seen": 0,
+    "when": 0,
+    "asset": "lab-a",
+    "version": 8,
+    "receiver": "edit",
+    "grade": "teaching-approved",
+    "valid_from": 0,
+    "valid_until": 50
+  },
+  {
+    "kind": "approval",
+    "seen": 1,
+    "when": 1,
+    "asset": "lab-b",
+    "version": 5,
+    "receiver": "edit",
+    "grade": "public-demo",
+    "valid_from": 1,
+    "valid_until": 65
+  },
+  {
+    "kind": "request",
+    "seen": 2,
+    "when": 2,
+    "asset": "lab-a",
+    "version": 8,
+    "receiver": "edit",
+    "needed_by": 46,
+    "priority": 8
+  },
+  {
+    "kind": "request",
+    "seen": 2,
+    "when": 2,
+    "asset": "lab-b",
+    "version": 5,
+    "receiver": "edit",
+    "needed_by": 37,
+    "priority": 9
+  },
+  {
+    "kind": "send_reading",
+    "seen": 12,
+    "when": 12,
+    "batch": "d-5",
+    "window": "w1",
+    "asset": "lab-a",
+    "version": 8,
+    "parts": [
+      "2855e40174306825f938632359cfa3343c5bb431f907d78d1fc3f3cbcce177f3",
+      "1455ae0dc1771e0ef0f129923faae0b83be06bf1b5b836d5fce385918d8034be"
+    ]
+  },
+  {
+    "kind": "block_arrival",
+    "seen": 13,
+    "when": 13,
+    "batch": "d-5",
+    "receiver": "edit",
+    "hash": "2855e40174306825f938632359cfa3343c5bb431f907d78d1fc3f3cbcce177f3"
+  },
+  {
+    "kind": "receipt",
+    "seen": 15,
+    "when": 15,
+    "batch": "d-5",
+    "receiver": "edit",
+    "asset": "lab-a",
+    "version": 8,
+    "state": "buffered",
+    "approved_return": true,
+    "missing": [
+      "d77ed1ded91b88cc13d4c09a9e0360430604ecb27a3c1f5fcf2d29e371b0a493"
+    ]
+  },
+  {
+    "kind": "withdraw",
+    "seen": 17,
+    "when": 17,
+    "asset": "lab-a",
+    "version": 8,
+    "parts": [
+      "1455ae0dc1771e0ef0f129923faae0b83be06bf1b5b836d5fce385918d8034be"
+    ],
+    "effective": 17
+  },
+  {
+    "kind": "block_arrival",
+    "seen": 21,
+    "when": 21,
+    "batch": "d-5",
+    "receiver": "edit",
+    "hash": "1455ae0dc1771e0ef0f129923faae0b83be06bf1b5b836d5fce385918d8034be"
+  },
+  {
+    "kind": "receipt",
+    "seen": 23,
+    "when": 23,
+    "batch": "d-5",
+    "receiver": "edit",
+    "asset": "lab-a",
+    "version": 8,
+    "state": "ready",
+    "approved_return": true,
+    "missing": []
+  },
+  {
+    "kind": "withdrawal_arrival",
+    "seen": 29,
+    "when": 29,
+    "batch": "d-5",
+    "asset": "lab-a",
+    "version": 8,
+    "receiver": "edit"
+  },
+  {
+    "kind": "send_reading",
+    "seen": 29,
+    "when": 28,
+    "batch": "d-7",
+    "window": "w2",
+    "asset": "lab-b",
+    "version": 5,
+    "parts": [
+      "b9998bf253588b475a1debbc9341560f99b66a630ed70f03c96f553d3ab00891"
+    ]
+  },
+  {
+    "kind": "block_arrival",
+    "seen": 30,
+    "when": 30,
+    "batch": "d-7",
+    "receiver": "edit",
+    "hash": "b9998bf253588b475a1debbc9341560f99b66a630ed70f03c96f553d3ab00891"
+  },
+  {
+    "kind": "receipt",
+    "seen": 32,
+    "when": 32,
+    "batch": "d-7",
+    "receiver": "edit",
+    "asset": "lab-b",
+    "version": 5,
+    "state": "ready",
+    "approved_return": true,
+    "missing": []
+  },
+  {
+    "kind": "receipt",
+    "seen": 40,
+    "when": 40,
+    "batch": "d-5",
+    "receiver": "edit",
+    "asset": "lab-a",
+    "version": 8,
+    "state": "removed",
+    "approved_return": true,
+    "missing": []
+  }
+]
